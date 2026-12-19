@@ -1,0 +1,9 @@
+.vercel/
+.env*
+node_modules/
+*.log
+.DS_Store
+*.pem
+*密钥*
+IELTS-*.json
+private/
